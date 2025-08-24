@@ -1,0 +1,83 @@
+/* Pizza.css */
+:root {
+  --primary-color: #ff6f61;
+  --secondary-color: #f4f4f9;
+  --text-color: #333;
+  --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease-in-out;
+}
+
+.pizza-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: var(--secondary-color);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  font-family: "Inter", sans-serif;
+}
+
+.pizza-name {
+  font-size: 1.8rem;
+  font-weight: 600;
+  color: var(--text-color);
+  margin: 0;
+  text-align: center;
+  text-transform: capitalize;
+}
+
+.pizza-toppings {
+  font-size: 1.2rem;
+  color: var(--text-color);
+  text-align: center;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.add-cheese-btn {
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: var(--transition);
+  box-shadow: var(--shadow);
+}
+
+.add-cheese-btn:hover {
+  background: #e55a50;
+  transform: translateY(-2px);
+}
+
+.add-cheese-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .pizza-container {
+    padding: 1.5rem;
+    margin: 1rem;
+  }
+
+  .pizza-name {
+    font-size: 1.5rem;
+  }
+
+  .pizza-toppings {
+    font-size: 1rem;
+  }
+
+  .add-cheese-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.9rem;
+  }
+}
